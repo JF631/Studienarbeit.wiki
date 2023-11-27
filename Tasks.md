@@ -7,7 +7,8 @@ Tasks that need to be done during the project:
 > - flight controller (directly connected to motor)
 > - additional computer (connected to flight controller)
 
-## Hardware assembly
+### Hardware assembly
+> - general wiring (connect battery to escs and flight controller)
 > - first step: without additional computer
 > - second step: include additional computer with camera
 
